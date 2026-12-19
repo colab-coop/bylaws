@@ -54,9 +54,7 @@ If possible, at least 50% of the seats shall be reserved for the diverse group, 
 
 The number of seats on the Board may change from time to time as the number of members increases or decreases.   
 
-The Board shall be formed at least annually. All members interested in participating in the Board shall approve by consensus a set of members to be put before the Member Body for ratification as the Board. The Member Body shall then ratify the Board's proposed formation according to the membership consensus process. Should the Member Body not ratify the Board, another group shall form and propose itself as Board. 
-
-Should the group of members interested in participating on the Board fail to come to a consensus on a proposed Board group the membership shall determine the proposed group through a Condorcet vote considering all members who put themselves forth. The group just formed shall be ratified according to the membership consensus process. 
+The Board shall be formed at least annually. Members who want to serve nominate themselves. Nominations stay open for 7 days. If fewer Members nominate themselves than there are seats, the People Circle shall reach out to Members and invite them to nominate themselves. If there are still fewer nominees than seats, the proposed slate shall be the Members who nominated themselves, and the Board shall be formed from that slate. If the number of nominees equals the number of seats, those nominees are the proposed slate. If there are more nominees than seats, the Member Body ranks them in a vote lasting 7 days. Each member may rank as many nominees as they want. Count the first choices. Drop the nominee with the fewest votes and move those votes to the next choice. Repeat until 7 nominees are left. They are the proposed slate. The proposed slate shall conform to the diversity guideline in this Section. The Member Body then ratifies that slate by the membership consensus process. If the slate is not ratified, nominations open again and the same method is used.
 
 In the event that no group is named Board, the entire Member Body shall take on the duties of the Board. 
 
